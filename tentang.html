@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami | The Grand Luminary</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar navbar-scrolled">
+        <div class="logo">SAYUDI'S HOTEL</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rooms.html">Kamar</a></li>
+                <li><a href="food.html">Food</a></li>
+                <li><a href="facilities.html">Fasilitas</a></li>
+                <li><a href="tentang.html" class="active">Tentang Kami</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+            </ul>
+        </nav>
+        <a href="https://wa.me/6285955149346" class="btn-nav">Pesan Sekarang</a>
+    </header>
+
+    <!-- HERO BANNER -->
+    <!-- Ganti 'images/hero-about.jpg' dengan foto gedung atau lobi utama hotel Anda -->
+    <section class="hero-banner" style="background-image: url('images/bel.avif');">
+        <div class="hero-banner-content">
+            <h1>Tentang Kami</h1>
+            <p>"Menghadirkan kehangatan pelayanan bintang lima berbalut kemewahan arsitektur modern sejak tahun 2026."</p>
+        </div>
+    </section>
+
+    <!-- FILOSOFI & SEJARAH SINGKAT -->
+    <section class="rooms-section">
+        <div class="section-title">
+            <h2>Warisan Kemewahan & Kenyamanan</h2>
+            <div class="divider"></div>
+            <p>Lebih dari sekadar tempat menginap, kami adalah tempat di mana momen berharga Anda diukir dengan indah.</p>
+        </div>
+
+        <!-- Layout Grid Tentang Kami -->
+        <div class="about-grid">
+            <div class="about-text">
+                <h3>Kisah Kami</h3>
+                <p>Berdiri megah di jantung kota, **THE SAYUDI'S** lahir dari visi untuk menciptakan sebuah oasis kemewahan yang memadukan keanggunan desain klasik dengan fungsionalitas modern.</p>
+                <p>Setiap sudut hotel kami dirancang dengan penuh ketelitian, menggunakan material premium pilihan demi menyajikan atmosfer yang tenang, eksklusif, dan tak terlupakan bagi setiap tamu yang datang.</p>
+                <p>Kami percaya bahwa kemewahan sejati terletak pada detail pelayanan. Oleh karena itu, seluruh staf kami berdedikasi penuh untuk memberikan layanan personal terbaik yang tulus dan hangat selama 24 jam.</p>
+            </div>
+            <div class="about-image-showcase">
+                <!-- TEMPAT TARUH FOTO SEJARAH / INTERIOR HOTEL -->
+                <img src="images/tim.png" alt="Interior Mewah The Grand Luminary">
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= BAGIAN KEPEMIMPINAN (3 TOKOH) ================= -->
+    <section class="rooms-section">
+        <div class="section-title">
+            <h2>Kepemimpinan</h2>
+            <div class="divider"></div>
+            <p>Temui para pemimpin visioner di balik pelayanan prima dan standar tinggi SAYUDI'S Hotel.</p>
+        </div>
+
+        <div class="team-container">
+            <!-- Tokoh 1: Direktur Utama -->
+            <div class="team-card">
+                <div class="team-img-wrapper">
+                    <!-- TEMPAT TARUH FOTO TOKOH 1 -->
+                    <img src="images/utama.jpeg" alt="Fenza Sofyan">
+                </div>
+                <div class="team-info">
+                    <h4>Dr.M.Satriawan Sd.Sm P.sMa. Mb G.</h4>
+                    <p class="role">Direktur Utama</p>
+                </div>
+            </div>
+
+            <!-- Tokoh 2: Direktur -->
+            <div class="team-card">
+                <div class="team-img-wrapper">
+                    <!-- TEMPAT TARUH FOTO TOKOH 2 -->
+                    <img src="images/dua.jpeg" alt="Agam Nugraha">
+                </div>
+                <div class="team-info">
+                    <h4>Dinatul Azzahro</h4>
+                    <p class="role">Direktur Operasional</p>
+                </div>
+            </div>
+
+            <!-- Tokoh 3: Direktur -->
+            <div class="team-card">
+                <div class="team-img-wrapper">
+                    <!-- TEMPAT TARUH FOTO TOKOH 3 -->
+                    <img src="images/ketiga.jpeg" alt="Basari Bachri">
+                </div>
+                <div class="team-info">
+                    <h4>Ayu Rizky Salsabila</h4>
+                    <p class="role">Direktur Keuangan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="hotel-faq-section">
+    <div class="faq-container-box">
+        <!-- Logo / Nama Hotel -->
+        <div class="faq-brand">
+            <span class="faq-logo-icon">🏨</span>THE SAYUDI'S
+        </div>
+
+        <!-- Judul -->
+        <h2 class="faq-main-title">Pertanyaan yang Sering Diajukan</h2>
+
+        <!-- Bar Pencarian (Gaya seperti di gambar) -->
+        <div class="faq-search-wrapper">
+            <span class="search-icon">🔍</span>
+            <input type="text" placeholder="Cari pertanyaan Anda di sini..." class="faq-search-input">
+        </div>
+
+        <!-- Daftar Accordion FAQ -->
+        <div class="faq-list">
+            
+            <!-- Item 1 (Otomatis Terbuka secara default) -->
+            <div class="faq-card">
+                <input type="checkbox" id="hotel-faq-1" class="faq-input-toggle" checked>
+                <label for="hotel-faq-1" class="faq-label-title">
+                    Bagaimana prosedur check-in dan check-out di hotel?
+                    <span class="faq-close-icon"></span>
+                </label>
+                <div class="faq-card-body">
+                    <p>Waktu standar check-in dimulai pukul 14:00 WIB dan check-out maksimal pukul 12:00 WIB. Layanan check-in lebih awal atau check-out terlambat dapat diajukan saat pemesanan dan bergantung pada ketersediaan kamar pada hari tersebut.</p>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="faq-card">
+                <input type="checkbox" id="hotel-faq-2" class="faq-input-toggle">
+                <label for="hotel-faq-2" class="faq-label-title">
+                    Apakah harga kamar sudah termasuk sarapan (breakfast)?
+                    <span class="faq-close-icon"></span>
+                </label>
+                <div class="faq-card-body">
+                    <p>Tergantung pada tipe paket kamar yang Anda pilih saat memesan. Kamar dengan tanda "Termasuk Sarapan" akan mendapatkan akses sarapan prasmanan gratis untuk 2 orang dewasa di restoran utama kami.</p>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="faq-card">
+                <input type="checkbox" id="hotel-faq-3" class="faq-input-toggle">
+                <label for="hotel-faq-3" class="faq-label-title">
+                    Apakah tersedia fasilitas Wi-Fi dan bagaimana cara mengaksesnya?
+                    <span class="faq-close-icon"></span>
+                </label>
+                <div class="faq-card-body">
+                    <p>Ya, fasilitas Wi-Fi berkecepatan tinggi tersedia gratis di seluruh area hotel dan kamar. Anda akan diberikan detail instruksi login beserta password unik saat melakukan proses check-in di resepsionis.</p>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="faq-card">
+                <input type="checkbox" id="hotel-faq-4" class="faq-input-toggle">
+                <label for="hotel-faq-4" class="faq-label-title">
+                    Bagaimana kebijakan pembatalan pemesanan kamar hotel?
+                    <span class="faq-close-icon"></span>
+                </label>
+                <div class="faq-card-body">
+                    <p>Pembatalan gratis dapat dilakukan maksimal 48 jam sebelum tanggal kedatangan. Pembatalan yang dilakukan lewat dari waktu tersebut atau jika tamu tidak datang (no-show) akan dikenakan denda setara biaya satu malam.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- ================= BAGIAN LAYANAN MANAJEMEN ================= -->
+    <section class="management-section">
+        <div class="section-title">
+            <h2>Layanan Manajemen</h2>
+            <div class="divider"></div>
+        </div>
+
+        <div class="management-grid">
+            <!-- Layanan 1 -->
+            <div class="management-item">
+                <div class="mgt-icon">
+                    <i class="fas fa-presentation-screen"></i> <!-- Ikon papan presentasi/grafik -->
+                </div>
+                <div class="mgt-content">
+                    <h3>Bantuan Teknis</h3>
+                    <p>Layanan Bantuan Teknis kami menyediakan keahlian dan pengalaman dalam desain, konstruksi dan penataan properti di berbagai bidang seperti Arsitektur, Mekanikal, Elektrikal, Peralatan Dapur dan Ruang Tamu, Pencahayaan, Desain Interior, dan Grafis.</p>
+                    <p>Para eksekutif kami memiliki pengalaman di tingkat operasional, mulai dari tahap pra-pembukaan, baik secara internasional maupun domestik.</p>
+                </div>
+            </div>
+
+            <!-- Layanan 2 -->
+            <div class="management-item">
+                <div class="mgt-icon">
+                    <i class="fas fa-presentation-screen"></i>
+                </div>
+                <div class="mgt-content">
+                    <h3>Studi Pra-Kelayakan</h3>
+                    <p>Tim manajemen kami menyediakan hal-hal berikut:</p>
+                    <ul class="mgt-list">
+                        <li>Riset pasar strategis, analisis objektif, dan rekomendasi.</li>
+                        <li>Menganalisis tujuan, mengidentifikasi peluang untuk investasi yang sukses.</li>
+                        <li>Menilai proyek investasi tertentu dan memberikan analisis kelayakan yang komprehensif.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Layanan 3 -->
+            <div class="management-item">
+                <div class="mgt-icon">
+                    <i class="fas fa-presentation-screen"></i>
+                </div>
+                <div class="mgt-content">
+                    <h3>Tinjauan Kebutuhan & Persyaratan Desain</h3>
+                    <p>Kami menyusun rekomendasi dan panduan lengkap untuk implementasi rencana investasi. Pelaksanaan program, perencanaan, dan desain diperlukan untuk membangun properti yang layak secara finansial, dengan menekankan implikasi operasional dan finansial, serta mempengaruhi arsitektur, desain interior, dan instalasi teknis.</p>
+                </div>
+            </div>
+
+            <!-- Layanan 4 -->
+            <div class="management-item">
+                <div class="mgt-icon">
+                    <i class="fas fa-presentation-screen"></i>
+                </div>
+                <div class="mgt-content">
+                    <h3>Daftar Perlengkapan, Furnitur, dan Peralatan</h3>
+                    <p>Departemen Pengembangan kami menerbitkan daftar Furnitur, Perlengkapan, dan Peralatan yang dibutuhkan berdasarkan spesifikasi proyek. Layanan ini meliputi:</p>
+                    <ul class="mgt-list">
+                        <li>Peninjauan dan saran perlengkapan, furnitur & peralatan.</li>
+                        <li>Estimasi biaya perlengkapan, furnitur & peralatan.</li>
+                        <li>Daftar pemasok perlengkapan, furnitur, dan peralatan alternatif.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Layanan 5 (Mengambil lebar 2 kolom pada layar besar agar seimbang) -->
+            <div class="management-item full-width">
+                <div class="mgt-icon">
+                    <i class="fas fa-presentation-screen"></i>
+                </div>
+                <div class="mgt-content">
+                    <h3>Bantuan Pra-Pembukaan</h3>
+                    <p>Dalam enam hingga tiga bulan sebelum hotel dibuka, Manajemen melakukan kegiatan Pra-Pembukaan yang meliputi:</p>
+                    <ul class="mgt-list bold-title">
+                        <li>
+                            <strong>Penyiapan Sumber Daya Manusia:</strong>
+                            <span>Rekrutmen, Pelatihan, Penetapan Kebijakan & Prosedur, Penempatan.</span>
+                        </li>
+                        <li>
+                            <strong>Penjualan & Pemasaran:</strong>
+                            <span>Aktivitas Pra Pemasaran, Penjualan Kilat, Pameran Dagang GTrade, Hubungan Masyarakat, Periklanan, Kampanye Pembukaan, Kunjungan Pengenalan, Upacara Pembukaan.</span>
+                        </li>
+                        <li>
+                            <strong>Bangunan & Administrasi:</strong>
+                            <span>Sistem Operasional & Prosedur (SOP) Pengaturan, Uji Komisioning & Pemeriksaan Bangunan, Pengaturan Manajemen Hotel, Pengaturan dan Pelatihan Akuntansi, Uji Masakan, Pengaturan Makanan & Minuman, Pengaturan Pembagian Kamar, Pengaturan dan Pelatihan Sistem Informasi Hotel.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Berita Premium -->
+<section class="news-section">
+    <div class="news-header">
+        <span class="news-subtitle">LATEST UPDATES</span>
+        <h2>Berita & Artikel Terkini</h2>
+        <div class="luxury-line"><span></span></div>
+        <p>Ikuti perkembangan terbaru, pencapaian, serta artikel gaya hidup eksklusif dari The SAYUDI'S</p>
+    </div>
+
+    <!-- Grid Berita -->
+    <div class="news-grid">
+        
+        <!-- Artikel 1: Penghargaan -->
+        <article class="news-card">
+            <div class="news-img-box">
+                <span class="news-category">Pencapaian</span>
+                <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800" alt="Penghargaan Hotel Terbaik">
+            </div>
+            <div class="news-content">
+                <div class="news-meta">
+                    <span class="news-date"><i class="fa-regular fa-calendar"></i> 18 Juli 2026</span>
+                </div>
+                <h3>The SAYUDI'S Raih Penghargaan "Best Luxury Hotel 2026"</h3>
+                <p>Komitmen kami dalam menyajikan pelayanan bintang lima berstandar internasional kembali mendapat apresiasi tertinggi tingkat nasional.</p>
+                <a href="detail-berita.html" class="btn-read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right-long"></i></a>
+            </div>
+        </article>
+
+        <!-- Artikel 2: Menu Baru / Kuliner -->
+        <article class="news-card">
+            <div class="news-img-box">
+                <span class="news-category">Kuliner</span>
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=800" alt="Menu Baru Restoran">
+            </div>
+            <div class="news-content">
+                <div class="news-meta">
+                    <span class="news-date"><i class="fa-regular fa-calendar"></i> 05 Juli 2026</span>
+                </div>
+                <h3>Petualangan Rasa Baru: Peluncuran Menu Musim Panas di Savour Resto</h3>
+                <p>Chef utama kami menghadirkan rangkaian hidangan penutup dan makanan utama berbahan lokal dengan teknik memasak modern Prancis.</p>
+                <a href="detail-berita.html" class="btn-read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right-long"></i></a>
+            </div>
+        </article>
+
+        <!-- Artikel 3: Fasilitas / Renovasi -->
+        <article class="news-card">
+            <div class="news-img-box">
+                <span class="news-category">Fasilitas</span>
+                <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800" alt="Fasilitas Spa Baru">
+            </div>
+            <div class="news-content">
+                <div class="news-meta">
+                    <span class="news-date"><i class="fa-regular fa-calendar"></i> 24 Juni 2026</span>
+                </div>
+                <h3>Wajah Baru Nirvana Spa: Sentuhan Relaksasi yang Lebih Privat</h3>
+                <p>Nikmati pengalaman penyembuhan tubuh dan pikiran yang diperbarui dengan teknologi hidroterapi terbaru dan ruang meditasi semi-outdoor.</p>
+                <a href="detail-berita.html" class="btn-read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right-long"></i></a>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+    <!-- Letakkan link Font Awesome ini di dalam tag <head> Anda jika belum ada -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+<!-- Bagian Kontak Media Sosial -->
+<section class="hotel-contact-section">
+  <h2>Hubungi & Ikuti Kami</h2>
+  <p>Temukan penawaran terbaik dan layanan pelanggan 24/7 melalui media sosial kami.</p>
+  
+  <div class="social-container">
+    <!-- WhatsApp -->
+    <a href="https://wa.me/nomor-wa-hotel" class="social-box whatsapp" target="_blank">
+      <div class="icon"><i class="fa-brands fa-whatsapp"></i></div>
+      <span>WhatsApp</span>
+    </a>
+
+    <!-- Instagram -->
+    <a href="https://instagram.com/username-hotel" class="social-box instagram" target="_blank">
+      <div class="icon"><i class="fa-brands fa-instagram"></i></div>
+      <span>Instagram</span>
+    </a>
+
+    <!-- Facebook -->
+    <a href="https://facebook.com/page-hotel" class="social-box facebook" target="_blank">
+      <div class="icon"><i class="fa-brands fa-facebook-f"></i></div>
+      <span>Facebook</span>
+    </a>
+
+    <!-- Telegram -->
+    <a href="https://t.me/username-hotel" class="social-box telegram" target="_blank">
+      <div class="icon"><i class="fa-brands fa-telegram"></i></div>
+      <span>Telegram</span>
+    </a>
+  </div>
+</section>
+
+    <!-- PILAR UTAMA KAMI (STATISTIK / NILAI) -->
+    <section class="values-section">
+        <div class="values-container">
+            <div class="value-card">
+                <h3>24/7</h3>
+                <h4>Layanan Butler</h4>
+                <p>Layanan personal yang siap sedia memenuhi segala kebutuhan Anda kapan saja.</p>
+            </div>
+            <div class="value-card">
+                <h3>150+</h3>
+                <h4>Kamar & Suite</h4>
+                <p>Ruang peristirahatan mewah yang dilengkapi teknologi pintar dan kasur ergonomis.</p>
+            </div>
+            <div class="value-card">
+                <h3>5⭐</h3>
+                <h4>Fasilitas Premium</h4>
+                <p>Mulai dari restoran fine-dining, kolam renang infinity, hingga spa relaksasi kelas dunia.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 The SAYUDI'S Hotel. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

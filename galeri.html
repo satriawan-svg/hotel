@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fasilitas Bintang Lima | The SAYUDI'S</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar navbar-scrolled">
+        <div class="logo">SAYUDI'S HOTEL</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rooms.html">Kamar</a></li>
+                <li><a href="food.html">Food</a></li>
+                <li><a href="facilities.html">Fasilitas</a></li>
+                <li><a href="tentang.html">Tentang Kami</a></li>
+                <li><a href="galeri.html" class="active">Galeri</a></li>
+            </ul>
+        </nav>
+        <a href="https://wa.me/6285955149346" class="btn-nav">Pesan Sekarang</a>
+    </header>
+
+    <!-- HERO BANNER -->
+    <!-- Ganti 'images/hero-about.jpg' dengan foto gedung atau lobi utama hotel Anda -->
+    <section class="hero-banner" style="background-image: url('images/momen.jpg');">
+        <div class="hero-banner-content">
+            <h1>Galeri</h1>
+            <p>"Menawarkan kemewahan fasilitas mutakhir berbalut pesona arsitektur modern sejak tahun 2026."</p>
+        </div>
+    </section>
+
+<section class="gallery-section">
+    <div class="gallery-header">
+        <span class="gallery-subtitle">THE MOMENTS</span>
+        <h2>Galeri Kegiatan Kami</h2>
+        <div class="luxury-line"><span></span></div>
+        <p>Momen berharga dari kegiatan sosial, seminar bisnis, hingga pelayanan terbaik di Sayudi's Hotel</p>
+    </div>
+
+    <!-- Tombol Filter Premium -->
+    <div class="gallery-filter">
+        <button class="filter-btn active" onclick="filterGallery('all', this)">Semua Momen</button>
+        <button class="filter-btn" onclick="filterGallery('amal', this)">Kegiatan Amal</button>
+        <button class="filter-btn" onclick="filterGallery('seminar', this)">Seminar & Event</button>
+        <button class="filter-btn" onclick="filterGallery('hotel', this)">Aktivitas Hotel</button>
+    </div>
+
+    <!-- Grid Foto Galeri Premium -->
+    <div class="gallery-grid">
+        
+        <!-- Foto 1: Amal Yatim & Miskin -->
+        <div class="gallery-item amal">
+            <div class="gallery-img-box">
+                <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800" alt="Santunan Anak Yatim">
+                <div class="gallery-overlay">
+                    <span class="gallery-tag">Amal & Sosial</span>
+                    <h3>Santunan Anak Yatim</h3>
+                    <p>Berbagi kebahagiaan dan rezeki bersama anak-anak panti asuhan.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Foto 2: Seminar -->
+        <div class="gallery-item seminar">
+            <div class="gallery-img-box">
+                <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800" alt="Seminar Bisnis">
+                <div class="gallery-overlay">
+                    <span class="gallery-tag">Corporate</span>
+                    <h3>Corporate Seminar 2026</h3>
+                    <p>Diskusi strategi bisnis bersama para pelaku industri nasional.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Foto 3: Amal Orang Miskin -->
+        <div class="gallery-item amal">
+            <div class="gallery-img-box">
+                <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=800" alt="Bantuan Sosial">
+                <div class="gallery-overlay">
+                    <span class="gallery-tag">Amal & Sosial</span>
+                    <h3>Bantuan Kaum Dhuafa</h3>
+                    <p>Penyaluran sembako rutin bagi warga sekitar yang membutuhkan.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Foto 4: Seminar/Workshop -->
+        <div class="gallery-item seminar">
+            <div class="gallery-img-box">
+                <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=800" alt="Workshop Event">
+                <div class="gallery-overlay">
+                    <span class="gallery-tag">Workshop</span>
+                    <h3>Pelatihan Digital UMKM</h3>
+                    <p>Mendukung pengembangan UMKM lewat edukasi teknologi.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Foto 5: Kegiatan Lainnya (Hotel/Pelayanan) -->
+        <div class="gallery-item hotel">
+            <div class="gallery-img-box">
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800" alt="Gala Dinner">
+                <div class="gallery-overlay">
+                    <span class="gallery-tag">Eksklusif</span>
+                    <h3>Gala Dinner Anniversary</h3>
+                    <p>Perayaan hari jadi Sayudi's Hotel bersama para tamu VIP.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Foto 5: Kegiatan Lainnya (Hotel/Pelayanan) -->
+        <div class="gallery-item hotel">
+            <div class="gallery-img-box">
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800" alt="Gala Dinner">
+                <div class="gallery-overlay">
+                    <span class="gallery-tag">Eksklusif</span>
+                    <h3>Gala Dinner Anniversary</h3>
+                    <p>Perayaan hari jadi Sayudi's Hotel bersama para tamu VIP.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Foto 5: Kegiatan Lainnya (Hotel/Pelayanan) -->
+        <div class="gallery-item hotel">
+            <div class="gallery-img-box">
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800" alt="Gala Dinner">
+                <div class="gallery-overlay">
+                    <span class="gallery-tag">Eksklusif</span>
+                    <h3>Gala Dinner Anniversary</h3>
+                    <p>Perayaan hari jadi Sayudi's Hotel bersama para tamu VIP.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Foto 6: Kegiatan Lainnya -->
+        <div class="gallery-item hotel">
+            <div class="gallery-img-box">
+                <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800" alt="Service Excellence">
+                <div class="gallery-overlay">
+                    <span class="gallery-tag">Aktivitas</span>
+                    <h3>Cooking Masterclass</h3>
+                    <p>Demo masak eksklusif bersama Chef utama Sayudi's Hotel.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <!-- PILAR UTAMA KAMI (STATISTIK / NILAI) -->
+    <section class="values-section">
+        <div class="values-container">
+            <div class="value-card">
+                <h3>24/7</h3>
+                <h4>Layanan Butler</h4>
+                <p>Layanan personal yang siap sedia memenuhi segala kebutuhan Anda kapan saja.</p>
+            </div>
+            <div class="value-card">
+                <h3>150+</h3>
+                <h4>Kamar & Suite</h4>
+                <p>Ruang peristirahatan mewah yang dilengkapi teknologi pintar dan kasur ergonomis.</p>
+            </div>
+            <div class="value-card">
+                <h3>5⭐</h3>
+                <h4>Fasilitas Premium</h4>
+                <p>Mulai dari restoran fine-dining, kolam renang infinity, hingga spa relaksasi kelas dunia.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 The SAYUDI'S Hotel. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

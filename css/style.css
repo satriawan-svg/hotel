@@ -1,0 +1,1358 @@
+/* --- RESET & BASE STYLES --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #fcfbf7; /* Putih gading mewah */
+    color: #2c2c2c;
+    scroll-behavior: smooth;
+}
+
+/* --- VARIABEL WARNA EMAS & GELAP --- */
+:root {
+    --gold: #c5a880;
+    --dark-gold: #a38558;
+    --dark: #1a1a1a;
+    --light-grey: #f4f4f4;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%; /* Sedikit lebih longgar di awal */
+    background-color: rgba(26, 26, 26, 0.1); /* Sangat transparan menyatu dengan hero */
+    backdrop-filter: blur(0px); 
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.5s ease; /* Transisi mulus saat di-scroll */
+}
+
+/* --- NAVBAR AKTIF (Dipicu oleh JS saat di-scroll ke bawah) --- */
+.navbar.navbar-scrolled {
+    padding: 15px 8%; /* Menyusut elegan */
+    background-color: rgba(26, 26, 26, 0.95); /* Menjadi gelap solid */
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(197, 168, 128, 0.3);
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--gold);
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    color: var(--gold);
+}
+
+.btn-nav {
+    background-color: transparent;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.btn-nav:hover {
+    background-color: var(--gold);
+    color: var(--dark);
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    height: 100vh;
+    background-image: url('../images/beground.jpg'); /* Cari gambar interior hotel mewah */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    color: #fff;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* Efek gelap agar teks terbaca */
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+.hero-content h5 {
+    font-size: 14px;
+    letter-spacing: 4px;
+    color: var(--gold);
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 56px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 35px;
+    font-weight: 300;
+    color: #e0e0e0;
+}
+
+.btn-primary {
+    background-color: var(--gold);
+    color: var(--dark);
+    padding: 15px 35px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: var(--dark-gold);
+    color: #fff;
+}
+
+/* --- ROOMS SECTION --- */
+.rooms-section {
+    padding: 100px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-title h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 40px;
+    font-weight: 400;
+    color: var(--dark);
+}
+
+.divider {
+    width: 60px;
+    height: 2px;
+    background-color: var(--gold);
+    margin: 20px auto;
+}
+
+.section-title p {
+    color: #777;
+    font-size: 15px;
+}
+
+.rooms-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+}
+
+.room-card {
+    background: #ffffff;
+    border: 1px solid rgba(197, 168, 128, 0.15);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+    transition: 0.4s ease;
+}
+
+.room-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(197, 168, 128, 0.15);
+}
+
+.room-img {
+    height: 550px;
+    overflow: hidden;
+}
+
+.room-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.room-card:hover .room-img img {
+    transform: scale(1.08);
+}
+
+.room-info {
+    padding: 30px;
+}
+
+.room-info h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.price {
+    color: var(--dark-gold);
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.price span {
+    font-size: 13px;
+    color: #888;
+    font-weight: 300;
+}
+
+.desc {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    height: 70px; /* Menjaga tinggi deskripsi agar simetris */
+}
+
+.btn-wa {
+    display: block;
+    text-align: center;
+    background-color: var(--dark);
+    color: #fff;
+    padding: 12px;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+    border: 1px solid var(--dark);
+}
+
+.btn-wa:hover {
+    background-color: transparent;
+    color: var(--dark);
+    border: 1px solid var(--dark);
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: var(--dark);
+    color: #888;
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 13px;
+    border-top: 1px solid rgba(197, 168, 128, 0.1);
+}
+/* --- LOKASI MAPS (DIPERBESAR) --- */
+.maps-section {
+    padding: 80px 8%;
+    background-color: #fcfbf7;
+}
+
+.map-container {
+    width: 100%;       /* Membuat peta melebar penuh mengikuti lebar halaman */
+    height: 500px;     /* Menambah tinggi peta agar lebih puas dilihat */
+    border: 1px solid rgba(197, 168, 128, 0.3);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    position: relative;
+    overflow: hidden;
+}
+
+.map-container iframe {
+    width: 100%;       /* Memaksa Google Maps di dalamnya melebar 100% */
+    height: 100%;      /* Memaksa Google Maps di dalamnya mengisi seluruh tinggi container */
+    border: 0;
+}
+
+.hero-banner {
+    position: relative;
+    width: 100%;
+    height: 60vh; /* Menggunakan 60% tinggi layar agar proporsional */
+    min-height: 380px;
+    margin-top: 0; /* Biarkan 0 karena kita menggunakan padding-top untuk mengompensasi navbar fixed */
+    padding-top: 100px; /* Memberi ruang aman agar teks tidak tertutup navbar */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Efek gelap transparan (overlay) agar teks mudah dibaca di atas gambar apa pun */
+.hero-banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* Sedikit lebih gelap agar teks kontras */
+    z-index: 1;
+}
+
+/* Kontainer teks di dalam Banner */
+.hero-banner-content {
+    position: relative;
+    z-index: 2; /* Naikkan layer di atas overlay hitam */
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+/* Judul Banner - SUDAH DIUBAH JADI WARNA EMAS MEWAH */
+.hero-banner-content h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 52px;
+    font-weight: 500; /* Sedikit ditebalkan dari 400 ke 500 agar warna emasnya lebih terlihat jelas */
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    
+    /* Perubahan warna emas & efek bayangan */
+    color: #d4af37 !important; /* Warna Emas Klasik (Metallic Gold) yang dikunci menggunakan !important */
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8); /* Bayangan hitam agar huruf emas tetap kontras di latar belakang apa pun */
+}
+
+/* Deskripsi / Kutipan Banner */
+.hero-banner-content p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.7;
+    color: #e0e0e0;
+    font-style: italic;
+}
+
+/* ================= ABOUT PAGE STYLES ================= */
+
+/* Layout Grid Cerita */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.about-text h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 400;
+    color: var(--dark);
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 15px;
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-image-showcase {
+    height: 400px;
+    overflow: hidden;
+    border: 1px solid rgba(197, 168, 128, 0.3);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+}
+
+.about-image-showcase img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Bagian Nilai & Statistik */
+.values-section {
+    background-color: #1a1a1a; /* Latar belakang gelap elegan */
+    padding: 80px 8%;
+    color: #ffffff;
+}
+
+.values-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    text-align: center;
+}
+
+.value-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 50px;
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.value-card h4 {
+    font-size: 18px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.value-card p {
+    font-size: 14px;
+    color: #b0b0b0;
+    line-height: 1.6;
+}
+
+/* Responsive Handphone */
+@media (max-width: 768px) {
+    .about-grid {
+        grid-template-columns: 1fr; /* Menjadi satu kolom jika layar HP */
+        gap: 30px;
+    }
+    
+    .about-image-showcase {
+        height: 280px;
+    }
+}
+
+/* ================= TEAM/LEADERSHIP SECTION ================= */
+.team-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    justify-content: center;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.team-card {
+    text-align: center;
+    background: transparent;
+    transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+}
+
+.team-img-wrapper {
+    width: 100%;
+    height: 340px; /* Menjaga agar semua foto memiliki tinggi yang seragam */
+    overflow: hidden;
+    background-color: #eaeaea; /* Warna abu-abu sementara sebelum foto diisi */
+    margin-bottom: 20px;
+    border: 1px solid rgba(197, 168, 128, 0.2);
+}
+
+.team-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Foto otomatis memotong rapi sesuai frame */
+    filter: grayscale(20%); /* Sentuhan estetik agak abu-abu klasik khas web premium */
+    transition: filter 0.3s ease;
+}
+
+.team-card:hover .team-img-wrapper img {
+    filter: grayscale(0%); /* Foto kembali berwarna penuh saat disorot (hover) */
+}
+
+.team-info h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--dark);
+    margin-bottom: 5px;
+}
+
+.team-info .role {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.btn-more {
+    display: inline-block;
+    font-size: 12px;
+    color: var(--dark-gold);
+    text-decoration: none;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 2px;
+    transition: color 0.3s, border-color 0.3s;
+}
+
+.btn-more:hover {
+    color: var(--dark);
+    border-color: var(--dark);
+}
+
+/* Penyesuaian agar posisi kartu rapi di layar tablet/laptop kecil */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .team-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* ================= LAYANAN MANAJEMEN STYLES ================= */
+.management-section {
+    padding: 60px 8%;
+    background-color: #faf8f5; /* Background krem sangat muda bersih dan elegan */
+}
+
+.management-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.management-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+/* Mengatur agar item ke-5 mengambil sisa ruang yang lebar di desktop */
+@media (min-width: 992px) {
+    .management-item.full-width {
+        grid-column: span 2;
+    }
+}
+
+/* Desain Bingkai Ikon Abu-abu */
+.mgt-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border: 1px solid #ccc;
+    background-color: #f5f5f5;
+    color: #666;
+    font-size: 18px;
+    flex-shrink: 0;
+    border-radius: 2px;
+}
+
+.mgt-content h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #333;
+    margin-bottom: 15px;
+    letter-spacing: 0.5px;
+    line-height: 1.4;
+}
+
+.mgt-content p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+/* Custom Bullet List */
+.mgt-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.mgt-list li {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #555;
+    position: relative;
+    padding-left: 15px;
+    margin-bottom: 8px;
+}
+
+.mgt-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #888;
+}
+
+/* Khusus Bullet List ber-Judul Tebal di Bantuan Pra-Pembukaan */
+.mgt-list.bold-title li {
+    padding-left: 15px;
+    margin-bottom: 15px;
+}
+
+.mgt-list.bold-title li strong {
+    display: block;
+    font-size: 13px;
+    color: #222;
+    text-transform: uppercase;
+    margin-bottom: 3px;
+}
+
+.mgt-list.bold-title li span {
+    font-size: 13.5px;
+    color: #555;
+}
+
+/* Responsif Layar Handphone */
+@media (max-width: 768px) {
+    .management-section {
+        padding: 40px 5%;
+    }
+    .management-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    .management-item.full-width {
+        grid-column: span 1;
+    }
+}
+
+/* Container Utama Belakang (Abu-abu Lembut) */
+.hotel-faq-section {
+    background-color: #f7f7f7;
+    padding: 60px 20px;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+/* Kotak Frame Putih Besar */
+.faq-container-box {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 900px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+/* Header Hotel / Brand */
+.faq-brand {
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    color: #1a1a1a;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* Judul FAQ Tebal Tengah */
+.faq-main-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 800;
+    color: #111111;
+    margin: 0 0 25px 0;
+    letter-spacing: -0.5px;
+}
+
+/* Gaya Bar Pencarian Oval */
+.faq-search-wrapper {
+    position: relative;
+    max-width: 500px;
+    margin: 0 auto 40px auto;
+}
+
+.faq-search-input {
+    width: 100%;
+    padding: 14px 20px 14px 45px;
+    border: 1px solid #e2e8f0;
+    border-radius: 30px;
+    font-size: 15px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+    outline: none;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.faq-search-input:focus {
+    border-color: #cbd5e1;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.search-icon {
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: #94a3b8;
+}
+
+/* Kumpulan List Kartu FAQ */
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Sembunyikan Checkbox Asli */
+.faq-input-toggle {
+    display: none;
+}
+
+/* Kartu FAQ Putih dengan Sudut Membulat Tebal */
+.faq-card {
+    background-color: #f8fafc; /* Warna dasar abu muda tipis di dalam list */
+    border: 1px solid #f1f5f9;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: background-color 0.3s ease;
+}
+
+/* Judul Pertanyaan Klik-able */
+.faq-label-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 30px;
+    font-size: 17px;
+    font-weight: 700;
+    color: #1e293b;
+    cursor: pointer;
+    user-select: none;
+    position: relative;
+}
+
+/* Struktur Ikon Plus Kustom di Kanan */
+.faq-close-icon {
+    width: 20px;
+    height: 20px;
+    position: relative;
+    display: inline-block;
+}
+
+.faq-close-icon::before,
+.faq-close-icon::after {
+    content: '';
+    position: absolute;
+    background-color: #0f172a;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Garis horizontal (+) */
+.faq-close-icon::before { width: 14px; height: 2px; }
+/* Garis vertikal (+) */
+.faq-close-icon::after { width: 2px; height: 14px; }
+
+
+/* --- LOGIK EVENT BUKA & BERUBAH JADI SILANG (X) --- */
+
+/* Saat Terbuka: Ubah Background Kartu Menjadi Putih Bersih */
+.faq-input-toggle:checked ~ .faq-label-title,
+.faq-input-toggle:checked ~ .faq-card-body {
+    background-color: #ffffff;
+}
+
+.faq-input-toggle:checked ~ .faq-label-title {
+    border-bottom: 1px solid #f1f5f9;
+}
+
+/* Animasi Putar Garis Menjadi Tanda Kali (X) */
+.faq-input-toggle:checked + .faq-label-title .faq-close-icon::before {
+    transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.faq-input-toggle:checked + .faq-label-title .faq-close-icon::after {
+    transform: translate(-50%, -50%) rotate(45deg);
+}
+
+/* Badan Konten Teks Jawaban */
+.faq-card-body {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    background-color: #f8fafc;
+}
+
+.faq-card-body p {
+    padding: 20px 30px 25px 30px;
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #475569;
+}
+
+/* Buka otomatis jika checkbox bernilai checked */
+.faq-input-toggle:checked ~ .faq-card-body {
+    max-height: 200px;
+}
+
+/* --- Pengaturan Umum & Section --- */
+.artikel-section {
+  padding: 40px 10%; /* Memberikan ruang di kanan-kiri agar tidak mentok layar */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+}
+
+.artikel-header {
+  margin-bottom: 30px;
+}
+
+.artikel-header h2 {
+  font-size: 28px;
+  color: #333;
+  margin: 10px 0;
+}
+
+.artikel-header p {
+  color: #666;
+  font-size: 14px;
+}
+
+/* Google Fonts untuk tampilan teks yang elegan */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+.hotel-contact-section {
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #f9f9f9; /* Warna latar belakang lembut */
+}
+
+.hotel-contact-section h2 {
+  font-size: 2rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.hotel-contact-section p {
+  color: #7f8c8d;
+  margin-bottom: 40px;
+  font-size: 1rem;
+}
+
+/* Container utama tombol */
+.social-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Desain dasar kotak sosmed */
+.social-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 30px;
+  background: #ffffff;
+  border-radius: 50px; /* Membuat bentuk kapsul yang modern */
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 1.1rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Efek membal halus */
+  border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+/* Ukuran Ikon */
+.social-box .icon {
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.4s;
+}
+
+/* --- EFEK HOVER (Saat Kursor Diarahkan) --- */
+.social-box:hover {
+  transform: translateY(-5px); /* Kotak sedikit naik */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  color: #ffffff; /* Teks berubah jadi putih */
+}
+
+.social-box:hover .icon {
+  transform: rotate(360deg); /* Ikon berputar keren */
+}
+
+/* Warna Spesifik Masing-Masing Medsos saat Hover */
+.whatsapp:hover {
+  background: #25D366;
+}
+
+.instagram:hover {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.facebook:hover {
+  background: #1877F2;
+}
+
+.telegram:hover {
+  background: #26A5E4;
+}
+
+/* Responsif untuk HP agar layout tetap rapi */
+@media (max-width: 600px) {
+  .social-container {
+    flex-direction: column;
+    width: 100%;
+  }
+  .social-box {
+    width: 80%;
+    justify-content: center;
+  }
+}
+
+/* --- LUXURY GALLERY SECTION --- */
+.gallery-section {
+    padding: 100px 7% 80px 7%;
+    background-color: #faf9f6; /* Warna putih gading yang mewah */
+}
+
+/* Header */
+.gallery-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px auto;
+}
+
+.gallery-subtitle {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 4px;
+    color: #c5a880; /* Warna Emas Khusus */
+    display: block;
+    margin-bottom: 10px;
+}
+
+.gallery-header h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    font-weight: 400;
+    color: #1a1a1a;
+    line-height: 1.2;
+}
+
+.luxury-line {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.luxury-line span {
+    width: 60px;
+    height: 1px;
+    background-color: #c5a880;
+    position: relative;
+}
+
+.luxury-line span::after {
+    content: '';
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background-color: #c5a880;
+    transform: rotate(45deg);
+    top: -3px;
+    left: calc(50% - 3px);
+}
+
+.gallery-header p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.95rem;
+    color: #666;
+    font-weight: 300;
+    line-height: 1.6;
+}
+
+/* Tombol Filter */
+.gallery-filter {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    font-family: 'Montserrat', sans-serif;
+    background: transparent;
+    border: 1px solid #e0e0e0;
+    padding: 12px 28px;
+    font-size: 0.85rem;
+    font-weight: 400;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #333;
+    cursor: pointer;
+    border-radius: 0px; /* Siku tajam memberikan kesan formal & premium */
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.filter-btn:hover, 
+.filter-btn.active {
+    background-color: #1a1a1a;
+    border-color: #1a1a1a;
+    color: #fff;
+    letter-spacing: 2.5px; /* Efek merenggang sedikit saat aktif */
+}
+
+/* Grid Layout */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+/* Gallery Items */
+.gallery-item {
+    position: relative;
+    opacity: 1;
+    transform: scale(1);
+    transition: opacity 0.4s ease, transform 0.4s ease, visibility 0.4s;
+    visibility: visible;
+}
+
+/* Saat difilter (disembunyikan) */
+.gallery-item.hidden {
+    opacity: 0;
+    transform: scale(0.9);
+    position: absolute;
+    visibility: hidden;
+    width: 0;
+    height: 0;
+    padding: 0;
+    margin: 0;
+    border: none;
+    overflow: hidden;
+}
+
+.gallery-img-box {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3; /* Memastikan semua foto punya proporsi sama secara otomatis */
+    overflow: hidden;
+    background-color: #1a1a1a;
+}
+
+.gallery-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(20%); /* Sedikit desaturasi untuk nuansa sinematik */
+    transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1), filter 0.8s;
+}
+
+/* Elegant Dark Overlay */
+.gallery-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(15, 15, 15, 0.9) 0%, rgba(15, 15, 15, 0.4) 60%, rgba(15, 15, 15, 0.1) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 35px;
+    box-sizing: border-box;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+/* Hover Effects */
+.gallery-item:hover img {
+    transform: scale(1.08);
+    filter: grayscale(0%);
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+/* Elemen teks di dalam overlay */
+.gallery-tag {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #c5a880;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+    transform: translateY(15px);
+    transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.gallery-overlay h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    color: #ffffff;
+    font-weight: 400;
+    margin-bottom: 8px;
+    transform: translateY(20px);
+    transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1) 0.05s;
+}
+
+.gallery-overlay p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.85rem;
+    color: #ccc;
+    font-weight: 300;
+    line-height: 1.5;
+    transform: translateY(25px);
+    transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1) 0.1s;
+}
+
+.gallery-item:hover .gallery-tag,
+.gallery-item:hover h3,
+.gallery-item:hover p {
+    transform: translateY(0); /* Efek teks naik berurutan saat di-hover */
+}
+
+/* Media Queries Responsif */
+@media (max-width: 768px) {
+    .gallery-section {
+        padding: 60px 5%;
+    }
+    .gallery-header h2 {
+        font-size: 2.2rem;
+    }
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 20px;
+    }
+}
+
+/* --- LUXURY NEWS SECTION --- */
+.news-section {
+    padding: 100px 7%;
+    background-color: #ffffff;
+}
+
+/* Header */
+.news-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 60px auto;
+}
+
+.news-subtitle {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 4px;
+    color: #c5a880; /* Warna Emas Identitas */
+    display: block;
+    margin-bottom: 10px;
+}
+
+.news-header h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    font-weight: 400;
+    color: #1a1a1a;
+    line-height: 1.2;
+}
+
+.news-header p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.95rem;
+    color: #666;
+    font-weight: 300;
+    line-height: 1.6;
+}
+
+/* Grid Berita */
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Kartu Berita */
+.news-card {
+    background: #ffffff;
+    border: 1px solid #eaeaea;
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    display: flex;
+    flex-direction: column;
+}
+
+.news-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+    border-color: #c5a880; /* Berubah bingkai emas tipis saat hover */
+}
+
+/* Wadah Gambar */
+.news-img-box {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background-color: #1a1a1a;
+}
+
+.news-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.news-card:hover .news-img-box img {
+    transform: scale(1.05);
+}
+
+/* Badge Kategori */
+.news-category {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    padding: 6px 14px;
+    z-index: 2;
+    border: 1px solid rgba(197, 168, 128, 0.3);
+}
+
+/* Konten Teks */
+.news-content {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.news-meta {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.8rem;
+    color: #999;
+    margin-bottom: 15px;
+}
+
+.news-meta i {
+    margin-right: 5px;
+    color: #c5a880;
+}
+
+.news-content h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem;
+    font-weight: 500;
+    line-height: 1.3;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+    /* Membatasi judul maksimal 2 baris agar rapi */
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.news-content p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.88rem;
+    color: #666;
+    line-height: 1.6;
+    font-weight: 300;
+    margin-bottom: 25px;
+    /* Membatasi teks rangkuman maksimal 3 baris */
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Tombol Baca Selengkapnya */
+.btn-read-more {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #1a1a1a;
+    text-decoration: none;
+    margin-top: auto; /* Memaksa tombol selalu berada di paling bawah kartu */
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.3s, gap 0.3s;
+}
+
+.btn-read-more i {
+    font-size: 0.9rem;
+    transition: transform 0.3s;
+}
+
+.news-card:hover .btn-read-more {
+    color: #c5a880; /* Berubah emas saat kartu di-hover */
+}
+
+.news-card:hover .btn-read-more i {
+    transform: translateX(5px); /* Efek panah bergeser maju sedikit */
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .news-section {
+        padding: 60px 5%;
+    }
+    .news-header h2 {
+        font-size: 2.2rem;
+    }
+    .news-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
